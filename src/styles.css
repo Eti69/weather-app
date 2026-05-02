@@ -1,0 +1,134 @@
+.date-time-loc{
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+html, body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+
+.temp-info{
+    display: flex;
+    flex-direction: row;
+
+    gap: 50px;
+    align-items: center;
+
+}
+
+
+.header{
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.date-time-container{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    
+}
+
+.main{
+    background-color: #5980B3;
+    width: 100%;
+    flex: 1;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    color: white;
+
+}
+
+.basic-info{
+    padding: 30px;
+}
+
+.time{
+    font-size: 35px;
+}
+
+.date-time-container{
+    align-items: center;
+}
+
+
+.date-time-loc {
+    background-color: rgba(0,0,0,0.2);
+    padding: 20px;
+    width: fit-content;
+    border-radius: 25px;
+    gap: 5px;
+}
+
+.date-time-loc p, .date-time-loc h1 {
+    margin: 0;
+    padding: 0;
+}
+
+.location-name{
+    margin: 0;
+    padding: 0;
+}
+
+.temperature{
+    font-size: 60px;
+}
+
+.basic-info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.date-time-container{
+    padding-bottom: 30px;
+}
+
+
+.info-card{
+
+     background-color: rgba(0,0,0,0.2);
+    padding: 20px;
+    width: 350px;
+    margin: 50px;
+
+    display: flex;
+
+    flex-wrap: wrap;
+
+    flex-direction: column;
+
+    border-radius: 25px;
+    gap: 30px;
+
+    padding-bottom: 30px;
+
+}
+
+.info-entry{
+    display: flex;
+    flex-direction: row;
+
+    justify-content: space-between;
+
+    font-size: 20px;
+}
